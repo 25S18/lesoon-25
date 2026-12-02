@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>＜subashshop＞ - 商品一覧</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header style="font-size: 1.5em; font-weight: bold; margin-bottom: 12px;">
+        ＜subashshop＞
+    </header>
+    <nav style="margin-bottom: 16px;">
+        <span id="user-status"></span>
+        <a href="cart.html">カートを見る</a> |
+        <a href="orders.html">注文履歴</a> |
+        <a href="login.html" id="login-link">ログイン</a> |
+        <a href="register.html" id="register-link">会員登録</a> |
+        <a href="admin.html" id="admin-link" hidden>商品管理</a>
+        <button type="button" id="logout-btn" hidden>ログアウト</button>
+    </nav>
+    <h1>商品一覧</h1>
+    <div id="product-list"></div>
+    <script src="app.js"></script>
+</body>
+</html>
